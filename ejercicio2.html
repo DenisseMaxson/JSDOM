@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <style>
+        .nota { padding: 10px; border: 1px solid #ccc; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+    <a href="index.html">← Volver al Menú</a>
+    <h2>Nombres de conejitos: </h2>
+    <p class="nota">Cinnamon</p>
+    <p class="nota">Moka mimi</p>
+    <p class="nota">Juana</p>
+    <p class="nota">Ramberto</p>
+    
+    <button onclick="cambiarColor()">Cambiar Color de nombres de conejitos</button>
+
+    <script>
+        function cambiarColor() {
+            const notas = document.getElementsByClassName("nota");
+
+            for (let i = 0; i < notas.length; i++) {
+                notas[i].style.color = "blue";
+            }
+        }
+    </script>
+</body>
+</html>

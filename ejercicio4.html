@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+    <style>
+        section { padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <a href="index.html">← Volver al Menú</a>
+    <h2>Cambiar Fondo de Secciones</h2>
+    
+    <section><h3>Manzana</h3></section>
+    <section><h3>Mango</h3></section>
+    <section><h3>Kiwi</h3></section>
+
+    <button onclick="cambiarFondo()">Cambiar Fondo de Secciones</button>
+
+    <script>
+        function cambiarFondo() {
+            const secciones = document.querySelectorAll("section");
+
+            secciones.forEach(seccion => {
+                seccion.style.backgroundColor = "lightpink"; 
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 5</title>
+</head>
+<body>
+    <a href="index.html">← Volver al Menú</a>
+    <h2>Contador de Clics</h2>
+    
+    <p>Clics realizados: <span id="cuenta">0</span></p>
+    <button onclick="incrementarContador()">Haz clic</button>
+    
+    <script>
+        let contador = 0; 
+
+        function incrementarContador() {
+            contador++;
+            const elementoContador = document.getElementById("cuenta");
+            elementoContador.innerText = contador;
+        }
+    </script>
+</body>
+</html>
